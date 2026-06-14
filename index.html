@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>🐢 Turtle Graphics | Python Style Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>🐢 TURTLE GRAPHICS SIMULATOR</h1>
+        <p>Python Turtle style | Mathematical patterns | Live drawing</p>
+    </div>
+
+    <div class="main-content">
+        <canvas id="turtleCanvas" width="800" height="600"></canvas>
+        
+        <div class="controls-panel">
+            <div class="control-group">
+                <h3>🎮 Turtle Controls</h3>
+                <div class="button-grid">
+                    <button class="cmd-btn" data-cmd="fd50">Forward 50</button>
+                    <button class="cmd-btn" data-cmd="bk50">Backward 50</button>
+                    <button class="cmd-btn" data-cmd="rt90">Right 90°</button>
+                    <button class="cmd-btn" data-cmd="lt90">Left 90°</button>
+                    <button class="cmd-btn" data-cmd="fd20">Forward 20</button>
+                    <button class="cmd-btn" data-cmd="bk20">Backward 20</button>
+                    <button class="cmd-btn" data-cmd="rt45">Right 45°</button>
+                    <button class="cmd-btn" data-cmd="lt45">Left 45°</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h3>🎨 Pen & Color</h3>
+                <div class="color-row">
+                    <input type="color" id="penColor" value="#ff6b6b">
+                    <label>Pen Color</label>
+                </div>
+                <div class="color-row">
+                    <input type="color" id="bgColor" value="#1a1a2e">
+                    <label>Background</label>
+                </div>
+                <div class="slider-row">
+                    <label>Pen Size: <span id="penSizeVal">2</span></label>
+                    <input type="range" id="penSize" min="1" max="10" value="2">
+                </div>
+                <div class="button-row">
+                    <button class="action-btn" id="penUpBtn">✏️ Pen Up</button>
+                    <button class="action-btn" id="penDownBtn">✏️ Pen Down</button>
+                    <button class="action-btn" id="clearBtn">🗑️ Clear</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h3>📐 Mathematical Patterns</h3>
+                <div class="button-grid">
+                    <button class="pattern-btn" data-pattern="square">Square</button>
+                    <button class="pattern-btn" data-pattern="circle">Circle</button>
+                    <button class="pattern-btn" data-pattern="star">Star (5-point)</button>
+                    <button class="pattern-btn" data-pattern="spiral">Spiral</button>
+                    <button class="pattern-btn" data-pattern="polygon">Polygon (6)</button>
+                    <button class="pattern-btn" data-pattern="flower">Flower</button>
+                    <button class="pattern-btn" data-pattern="snowflake">Snowflake</button>
+                    <button class="pattern-btn" data-pattern="mandala">Mandala</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h3>📝 Python Code Editor</h3>
+                <textarea id="pythonCode" rows="4" placeholder="Write Python turtle commands here...&#10;Example:&#10;fd 100&#10;rt 90&#10;fd 100&#10;rt 90&#10;fd 100&#10;rt 90&#10;fd 100"></textarea>
+                <button class="run-btn" id="runCodeBtn">▶️ Run Python Code</button>
+                <button class="run-btn" id="resetTurtleBtn">🔄 Reset Turtle</button>
+            </div>
+
+            <div class="status-bar">
+                <span>📍 Position: <span id="posX">0</span>, <span id="posY">0</span></span>
+                <span>🧭 Heading: <span id="heading">0</span>°</span>
+                <span>✏️ Pen: <span id="penStatus">DOWN</span></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
